@@ -1,0 +1,42 @@
+# Configuration for the newer MyST engine (mystmd / Jupyter Book 2).
+# Sphinx ignores this file; mystmd ignores conf.py. Use either engine:
+#   myst start          # local preview at http://localhost:3000
+#   myst build --html   # static site in _build/html
+version: 1
+project:
+  title: Polish groups
+  subtitle: A living, hypertextual encyclopaedia (prototype)
+  authors:
+    - name: LogicArtificialis
+  # The repository adds an "Edit this page" link to the GitHub source of every page.
+  github: https://github.com/eulogica/polishgroups-encyclopaedia
+  bibliography:
+    - ../references.bib
+  numbering:
+    enumerator: "%s"
+  toc:
+    - file: index.md
+    - file: entries/01-polish-groups.md
+    - file: entries/02-subgroups-quotients.md
+    - file: entries/03-automatic-continuity.md
+    - file: entries/04-universal-groups.md
+    - file: entries/05-non-archimedean.md
+    - file: entries/06-automorphism-groups.md
+    - file: entries/07-tsi-groups.md
+    - file: entries/08-cli-groups.md
+    - file: entries/09-locally-compact.md
+    - file: entries/10-abelian.md
+    - file: entries/11-polish-group-actions.md
+    - file: entries/12-orbit-equivalence-relations.md
+  exclude:
+    - bibliography.md
+site:
+  template: book-theme
+  options:
+    # The editor's mark, from https://logicartificialis.org (see ../images/logicartificialis).
+    logo: ../images/logicartificialis/mark.svg
+    logo_alt: LogicArtificialis
+    favicon: ../images/logicartificialis/mark.ico
+    logo_text: Polish groups
+    # Styles for the links after each statement (see tools/site_map.py).
+    style: ./encyclopaedia.css
