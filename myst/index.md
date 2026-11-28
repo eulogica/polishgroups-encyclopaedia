@@ -20,12 +20,12 @@ relations. It is meant to grow: entries are added and revised over time. Hover
 over a reference to a definition or theorem to preview it.
 
 The same entries are also available in a
-[LaTeX version](https://polishgroups.org/latex/), with a permanent tag
+[LaTeX version](https://modernmath.com/polish-groups/latex/), with a permanent tag
 for every statement, a dependency graph and a PDF. The
-[interactive proof tree](https://polishgroups.org/proof-tree/) draws
+[interactive proof tree](https://modernmath.com/polish-groups/proof-tree/) draws
 every statement with what it rests on; selecting a result shows its
 statement, its proof and its proof tree. The
-[proof trees of the main results](https://polishgroups.org/proof-tree/main/),
+[proof trees of the main results](https://modernmath.com/polish-groups/proof-tree/main/),
 the theorems that no other statement uses, are collected on one page.
 
 % map-of-the-encyclopaedia

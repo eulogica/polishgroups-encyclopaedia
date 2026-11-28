@@ -1,9 +1,9 @@
 # Polish groups
 
-**Website: <https://polishgroups.org>** (MyST version; the LaTeX version
-is at <https://polishgroups.org/latex/>, the interactive proof tree of
-all statements at <https://polishgroups.org/proof-tree/>, and the proof
-trees of the main results at <https://polishgroups.org/proof-tree/main/>).
+**Website: <https://modernmath.com/polish-groups>** (MyST version; the LaTeX version
+is at <https://modernmath.com/polish-groups/latex/>, the interactive proof tree of
+all statements at <https://modernmath.com/polish-groups/proof-tree/>, and the proof
+trees of the main results at <https://modernmath.com/polish-groups/proof-tree/main/>).
 Every page links to its source file in this repository. To propose a change,
 see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -60,7 +60,8 @@ myst build --html            # static site in myst/_build/html
 ```
 
 The GitHub workflow builds everything on every push and publishes the `main`
-branch to <https://polishgroups.org> through GitHub Pages: the mystmd
+branch to <https://modernmath.com/polish-groups> through GitHub Pages and the ModernMath site
+(repository `eulogica/modern-math`): the mystmd
 build at the root and the LaTeX build under `/latex/`.
 
 ## Contributing
